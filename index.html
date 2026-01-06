@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+
+<html class="light" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Edusoft - La solution de gestion scolaire tout-en-un</title>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&amp;family=Noto+Sans:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<!-- Material Icons -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Theme Config -->
+<script src="assets/js/tailwind-config.js"></script>
+<link href="assets/css/global.css" rel="stylesheet"/>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-[#111318] dark:text-white transition-colors duration-200">
+<!-- Top Navigation -->
+<header class="sticky top-0 z-50 w-full bg-surface-light dark:bg-surface-dark border-b border-[#f0f2f4] dark:border-[#2a3441]">
+<div class="px-4 md:px-10 py-3 flex items-center justify-between max-w-7xl mx-auto">
+<div class="flex items-center gap-4 text-[#111318] dark:text-white">
+<div class="size-8 text-primary flex items-center justify-center">
+<span class="material-symbols-outlined !text-3xl">school</span>
+</div>
+<h2 class="text-[#111318] dark:text-white text-xl font-bold leading-tight tracking-[-0.015em]">Edusoft</h2>
+</div>
+<!-- Desktop Menu -->
+<div class="hidden md:flex flex-1 justify-end gap-8 items-center">
+<div class="flex items-center gap-6">
+<a class="text-[#111318] dark:text-gray-200 hover:text-primary dark:hover:text-primary transition-colors text-sm font-medium leading-normal" href="pages/fonctionnalites.html">Fonctionnalités</a>
+<a class="text-[#111318] dark:text-gray-200 hover:text-primary dark:hover:text-primary transition-colors text-sm font-medium leading-normal" href="pages/packs-offres.html">Tarifs</a>
+<a class="text-[#111318] dark:text-gray-200 hover:text-primary dark:hover:text-primary transition-colors text-sm font-medium leading-normal" href="#apropos">À propos</a>
+<a class="text-[#111318] dark:text-gray-200 hover:text-primary dark:hover:text-primary transition-colors text-sm font-medium leading-normal" href="pages/demo-contact.html">Contact</a>
+</div>
+<button class="flex cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary hover:bg-primary-dark transition-colors text-white text-sm font-bold leading-normal tracking-[0.015em]" data-href="pages/demo-contact.html">
+<span class="truncate">Demander une démo</span>
+</button>
+</div>
+<!-- Mobile Menu Icon -->
+<div class="md:hidden text-[#111318] dark:text-white">
+<span class="material-symbols-outlined">menu</span>
+</div>
+</div>
+</header>
+<main class="flex flex-col w-full">
+<!-- Hero Section -->
+<section class="relative bg-surface-light dark:bg-surface-dark overflow-hidden">
+<div class="max-w-7xl mx-auto px-4 md:px-10 py-12 md:py-20 lg:py-24">
+<div class="flex flex-col lg:flex-row gap-12 items-center">
+<div class="flex flex-col gap-6 lg:w-1/2 text-left z-10">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-primary/10 w-fit">
+<span class="material-symbols-outlined text-primary text-sm">verified</span>
+<span class="text-primary text-xs font-bold uppercase tracking-wide">Leader au Sénégal</span>
+</div>
+<h1 class="text-[#111318] dark:text-white text-4xl sm:text-5xl lg:text-6xl font-black leading-[1.1] tracking-[-0.033em]">
+Edusoft – La solution de gestion scolaire tout-en-un
+</h1>
+<h2 class="text-[#616f89] dark:text-gray-300 text-lg md:text-xl font-normal leading-relaxed max-w-xl">
+Simplifiez la vie de votre établissement. Scolarité, comptabilité, paiements et e-learning sur une seule plateforme intuitive et sécurisée.
+</h2>
+<div class="flex flex-wrap gap-4 mt-2">
+<button class="flex min-w-[160px] cursor-pointer items-center justify-center rounded-lg h-12 px-6 bg-primary hover:bg-primary-dark transition-all text-white text-base font-bold shadow-lg shadow-primary/20" data-href="pages/demo-contact.html">
+<span>Demander une démo gratuite</span>
+</button>
+<button class="flex min-w-[160px] cursor-pointer items-center justify-center rounded-lg h-12 px-6 bg-[#f0f2f4] hover:bg-[#e2e4e8] dark:bg-gray-700 dark:hover:bg-gray-600 dark:text-white transition-all text-[#111318] text-base font-bold" data-href="pages/demo-contact.html">
+<span>Nous contacter</span>
+</button>
+</div>
+<p class="text-xs text-gray-500 dark:text-gray-400 mt-2 flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">check_circle</span> Pas d'installation requise. Support local 24/7.
+</p>
+</div>
+<div class="lg:w-1/2 w-full relative">
+<!-- Background Pattern Decor -->
+<div class="absolute -top-10 -right-10 w-64 h-64 bg-primary/10 rounded-full blur-3xl"></div>
+<div class="absolute -bottom-10 -left-10 w-64 h-64 bg-blue-300/10 dark:bg-blue-900/20 rounded-full blur-3xl"></div>
+<!-- Main Dashboard Image -->
+<div class="relative w-full aspect-[4/3] bg-cover bg-center rounded-xl shadow-2xl border border-gray-100 dark:border-gray-700 overflow-hidden transform hover:scale-[1.01] transition-transform duration-500" data-alt="Modern dashboard interface on a laptop showing school analytics and charts" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBcPFo7TLwhMNMSk2MebZByzzk7yEIsDUR8tyod1G8KjhyqteEVz_vNfWbAYAvF29BqBw_H0HafING4s-H9K4GQS1jrEITPvtWckx0lamcSfC5Mgjtw8BvtZKbBRXPRRtHx9mY2G8645EzXlazE1_tUWzBO5vG0e5hRNOyDNwCFeFXscK7A2C4P50_7kThDRj_CxXFKfPBNCgqgHwGMNE3vGRUXkmzwhswaJ8nfrsnNyANXnY1T1SqwJSH0PBj9tezHHAMnSPCbvQY");'>
+<!-- Overlay for better text contrast if needed, mostly aesthetic here -->
+<div class="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent"></div>
+</div>
+<!-- Floating Card Badge -->
+<div class="absolute -bottom-6 -left-4 md:bottom-8 md:-left-8 bg-white dark:bg-gray-800 p-4 rounded-lg shadow-xl border border-gray-100 dark:border-gray-700 max-w-[200px] hidden md:flex flex-col gap-2">
+<div class="flex items-center gap-2">
+<div class="w-2 h-2 rounded-full bg-green-500"></div>
+<span class="text-xs font-semibold text-gray-500 dark:text-gray-400">Paiements reçus</span>
+</div>
+<div class="text-xl font-bold text-[#111318] dark:text-white">2.5M FCFA</div>
+<div class="text-xs text-green-600 font-medium">+12% cette semaine</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Trust / Social Proof Section -->
+<section class="py-10 bg-white dark:bg-gray-900 border-y border-gray-100 dark:border-gray-800">
+<div class="max-w-7xl mx-auto px-4 md:px-10 text-center">
+<p class="text-sm font-semibold text-gray-500 dark:text-gray-400 uppercase tracking-wider mb-8">Déjà utilisé par les meilleurs établissements au Sénégal</p>
+<div class="flex flex-wrap justify-center gap-8 md:gap-16 items-center opacity-60 grayscale hover:grayscale-0 transition-all duration-500">
+<!-- Placeholder Logos using Text/Icon representation for demo -->
+<div class="flex items-center gap-2 text-xl font-bold text-gray-400 dark:text-gray-500">
+<span class="material-symbols-outlined text-3xl">school</span> UNIV-DAKAR
+                    </div>
+<div class="flex items-center gap-2 text-xl font-bold text-gray-400 dark:text-gray-500">
+<span class="material-symbols-outlined text-3xl">local_library</span> LYCÉE-SENE
+                    </div>
+<div class="flex items-center gap-2 text-xl font-bold text-gray-400 dark:text-gray-500">
+<span class="material-symbols-outlined text-3xl">menu_book</span> ÉCOLE-SUP
+                    </div>
+<div class="flex items-center gap-2 text-xl font-bold text-gray-400 dark:text-gray-500">
+<span class="material-symbols-outlined text-3xl">history_edu</span> ACADÉMIE
+                    </div>
+</div>
+</div>
+</section>
+<!-- Value Proposition / Features Grid -->
+<section class="py-16 md:py-24 bg-background-light dark:bg-background-dark">
+<div class="max-w-7xl mx-auto px-4 md:px-10">
+<div class="text-center max-w-3xl mx-auto mb-16">
+<h2 class="text-3xl md:text-4xl font-bold text-[#111318] dark:text-white mb-4">Pourquoi choisir Edusoft ?</h2>
+<p class="text-lg text-[#616f89] dark:text-gray-300">Une plateforme conçue spécifiquement pour répondre aux défis quotidiens des écoles, universités et centres de formation.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Feature 1 -->
+<div class="bg-white dark:bg-surface-dark p-8 rounded-2xl shadow-sm hover:shadow-md transition-shadow border border-gray-100 dark:border-gray-800 group">
+<div class="w-14 h-14 rounded-xl bg-blue-50 dark:bg-blue-900/30 flex items-center justify-center mb-6 group-hover:bg-primary group-hover:text-white transition-colors text-primary">
+<span class="material-symbols-outlined text-3xl">database</span>
+</div>
+<h3 class="text-xl font-bold text-[#111318] dark:text-white mb-3">Centralisez vos données</h3>
+<p class="text-[#616f89] dark:text-gray-400 leading-relaxed">
+                            Plus de fichiers Excel dispersés. Retrouvez les dossiers élèves, les notes et l'historique administratif au même endroit, accessible partout.
+                        </p>
+</div>
+<!-- Feature 2 -->
+<div class="bg-white dark:bg-surface-dark p-8 rounded-2xl shadow-sm hover:shadow-md transition-shadow border border-gray-100 dark:border-gray-800 group">
+<div class="w-14 h-14 rounded-xl bg-blue-50 dark:bg-blue-900/30 flex items-center justify-center mb-6 group-hover:bg-primary group-hover:text-white transition-colors text-primary">
+<span class="material-symbols-outlined text-3xl">credit_card</span>
+</div>
+<h3 class="text-xl font-bold text-[#111318] dark:text-white mb-3">Simplifiez la facturation</h3>
+<p class="text-[#616f89] dark:text-gray-400 leading-relaxed">
+                            Générez des factures automatiquement, suivez les paiements en temps réel et envoyez des rappels aux parents par SMS ou email.
+                        </p>
+</div>
+<!-- Feature 3 -->
+<div class="bg-white dark:bg-surface-dark p-8 rounded-2xl shadow-sm hover:shadow-md transition-shadow border border-gray-100 dark:border-gray-800 group">
+<div class="w-14 h-14 rounded-xl bg-blue-50 dark:bg-blue-900/30 flex items-center justify-center mb-6 group-hover:bg-primary group-hover:text-white transition-colors text-primary">
+<span class="material-symbols-outlined text-3xl">school</span>
+</div>
+<h3 class="text-xl font-bold text-[#111318] dark:text-white mb-3">Boostez l'apprentissage</h3>
+<p class="text-[#616f89] dark:text-gray-400 leading-relaxed">
+                            Offrez des outils modernes d'e-learning : cours en ligne, devoirs à distance et carnets de notes numériques pour les enseignants et élèves.
+                        </p>
+</div>
+</div>
+</div>
+</section>
+<!-- Detailed Feature Breakdown (Alternating) -->
+<section class="py-16 bg-white dark:bg-surface-dark">
+<div class="max-w-7xl mx-auto px-4 md:px-10 flex flex-col gap-24">
+<!-- Row 1: Admin -->
+<div class="flex flex-col lg:flex-row items-center gap-12 lg:gap-20">
+<div class="lg:w-1/2 order-2 lg:order-1">
+<div class="w-full aspect-video rounded-2xl bg-gray-100 dark:bg-gray-800 overflow-hidden shadow-lg" data-alt="Person working on tablet reviewing student profiles and administrative data" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCq-Q7H_uFIBY1zBIDAPMdFzcfEHeINIRHEdoYJ5qoA7SeC-mFZqYXr6NQ4l5aI8WKWxM2d2eMAYeYQFgbM54EMMiTLGs6tV-9XEwbyWOefWJFvS-M4ve9KsOcjaQDgB5ZEaudz56mrZdD9ewagEE6aHYJCHCNvAz2WhbdFKPfMX1A4_Z8ELKL8kREPzi1P5JDDZGYGCtgMnPr8lMggDEJ0P-_WXuHRcp1VJpM0jeOZ1GEnfivblnXXgy805YPBt6qR3TkQ23tNat0"); background-size: cover; background-position: center;'>
+</div>
+</div>
+<div class="lg:w-1/2 order-1 lg:order-2">
+<div class="flex items-center gap-2 mb-4">
+<span class="px-3 py-1 bg-blue-100 dark:bg-blue-900/40 text-primary rounded-full text-xs font-bold uppercase">Administration</span>
+</div>
+<h2 class="text-3xl md:text-4xl font-bold text-[#111318] dark:text-white mb-6">Gestion administrative sans effort</h2>
+<ul class="space-y-4">
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary mt-1">check_circle</span>
+<span class="text-[#616f89] dark:text-gray-300 text-lg">Inscriptions et réinscriptions en ligne rapides.</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary mt-1">check_circle</span>
+<span class="text-[#616f89] dark:text-gray-300 text-lg">Gestion des emplois du temps et des salles.</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary mt-1">check_circle</span>
+<span class="text-[#616f89] dark:text-gray-300 text-lg">Génération automatique des bulletins et certificats.</span>
+</li>
+</ul>
+</div>
+</div>
+<!-- Row 2: Finance -->
+<div class="flex flex-col lg:flex-row items-center gap-12 lg:gap-20">
+<div class="lg:w-1/2 order-1">
+<div class="flex items-center gap-2 mb-4">
+<span class="px-3 py-1 bg-green-100 dark:bg-green-900/40 text-green-700 dark:text-green-400 rounded-full text-xs font-bold uppercase">Finance</span>
+</div>
+<h2 class="text-3xl md:text-4xl font-bold text-[#111318] dark:text-white mb-6">Comptabilité transparente et sécurisée</h2>
+<p class="text-[#616f89] dark:text-gray-300 text-lg mb-6">
+                            Gardez un œil sur la santé financière de votre école. Edusoft automatise le suivi des scolarités et vous alerte en cas de retard.
+                        </p>
+<div class="flex gap-4 mb-2">
+<div class="p-4 bg-background-light dark:bg-background-dark rounded-lg flex-1 border border-gray-100 dark:border-gray-700">
+<div class="text-2xl font-bold text-[#111318] dark:text-white mb-1">100%</div>
+<div class="text-sm text-gray-500">Traçabilité</div>
+</div>
+<div class="p-4 bg-background-light dark:bg-background-dark rounded-lg flex-1 border border-gray-100 dark:border-gray-700">
+<div class="text-2xl font-bold text-[#111318] dark:text-white mb-1">-30%</div>
+<div class="text-sm text-gray-500">Retards de paiement</div>
+</div>
+</div>
+</div>
+<div class="lg:w-1/2 order-2">
+<div class="w-full aspect-video rounded-2xl bg-gray-100 dark:bg-gray-800 overflow-hidden shadow-lg relative group" data-alt="Abstract representation of financial growth and digital payments">
+<!-- Creating a CSS-only abstract dashboard representation for "Finance" -->
+<div class="absolute inset-0 bg-gradient-to-br from-gray-50 to-gray-200 dark:from-gray-800 dark:to-gray-900 flex items-center justify-center">
+<div class="w-3/4 h-3/4 bg-white dark:bg-gray-700 rounded-lg shadow-xl p-6 flex flex-col gap-4">
+<div class="flex justify-between items-center border-b border-gray-100 dark:border-gray-600 pb-4">
+<div class="h-4 w-32 bg-gray-200 dark:bg-gray-600 rounded"></div>
+<div class="h-8 w-8 bg-green-100 dark:bg-green-900 rounded-full flex items-center justify-center text-green-600">
+<span class="material-symbols-outlined text-sm">attach_money</span>
+</div>
+</div>
+<div class="flex gap-2 items-end h-32 justify-between px-2">
+<div class="w-8 bg-blue-200 dark:bg-blue-900 h-[40%] rounded-t"></div>
+<div class="w-8 bg-blue-300 dark:bg-blue-800 h-[60%] rounded-t"></div>
+<div class="w-8 bg-primary h-[85%] rounded-t"></div>
+<div class="w-8 bg-blue-300 dark:bg-blue-800 h-[55%] rounded-t"></div>
+<div class="w-8 bg-blue-200 dark:bg-blue-900 h-[45%] rounded-t"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Row 3: E-Learning -->
+<div class="flex flex-col lg:flex-row items-center gap-12 lg:gap-20">
+<div class="lg:w-1/2 order-2 lg:order-1">
+<div class="w-full aspect-video rounded-2xl bg-gray-100 dark:bg-gray-800 overflow-hidden shadow-lg" data-alt="Students in a classroom using laptops for e-learning" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDghtZHktH6jHhD_6Sif__ixHw2oII7N14mtaTccJbpBFU--T14VyNiMdnSAh3i2OveKLCD5Fl-_0hJtb7WLs1vB0YgFt_yZxE5J4w4KTsyG5WaVma0bVW-DfPFueWeajd8lVXCGx33glWAxKfRcU2st0ox8nUGqQ1JHcuyAE6n6eyMOWw0-ANXZSC8KcfBFl5m5JNjEWvyAfY1GzwfGDy2-r4zAg6cdO63stVfWtFG6PUCWVQM6XTuz9iDxp8r0fU5koTiy1_trlE"); background-size: cover; background-position: center;'>
+</div>
+</div>
+<div class="lg:w-1/2 order-1 lg:order-2">
+<div class="flex items-center gap-2 mb-4">
+<span class="px-3 py-1 bg-purple-100 dark:bg-purple-900/40 text-purple-700 dark:text-purple-400 rounded-full text-xs font-bold uppercase">Pédagogie</span>
+</div>
+<h2 class="text-3xl md:text-4xl font-bold text-[#111318] dark:text-white mb-6">E-learning &amp; Collaboration</h2>
+<p class="text-[#616f89] dark:text-gray-300 text-lg mb-6">
+                            La classe ne s'arrête pas à la porte de l'école. Partagez des ressources, donnez des devoirs et communiquez avec les parents directement via l'application.
+                        </p>
+<button class="text-primary font-bold hover:underline flex items-center gap-1">
+                            Découvrir le module E-learning <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Final CTA Section -->
+<section class="py-20 bg-primary relative overflow-hidden">
+<!-- Decorative circles -->
+<div class="absolute top-0 left-0 w-64 h-64 bg-white/5 rounded-full -translate-x-1/2 -translate-y-1/2"></div>
+<div class="absolute bottom-0 right-0 w-96 h-96 bg-white/5 rounded-full translate-x-1/3 translate-y-1/3"></div>
+<div class="max-w-4xl mx-auto px-4 text-center relative z-10">
+<h2 class="text-3xl md:text-5xl font-black text-white mb-6 tracking-tight">Prêt à moderniser votre établissement ?</h2>
+<p class="text-blue-100 text-lg md:text-xl mb-10 max-w-2xl mx-auto">Rejoignez les centaines d'écoles qui font confiance à Edusoft pour leur gestion quotidienne. Commencez dès aujourd'hui.</p>
+<div class="flex flex-col sm:flex-row gap-4 justify-center">
+<button class="flex items-center justify-center h-14 px-8 bg-white text-primary text-lg font-bold rounded-lg hover:bg-gray-100 transition-colors shadow-xl" data-href="pages/demo-contact.html">
+                        Demander une démo gratuite
+                    </button>
+<button class="flex items-center justify-center h-14 px-8 bg-transparent border-2 border-white text-white text-lg font-bold rounded-lg hover:bg-white/10 transition-colors" data-href="pages/demo-contact.html">
+                        Contacter l'équipe
+                    </button>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-background-light dark:bg-background-dark pt-16 pb-8 border-t border-gray-200 dark:border-gray-800">
+<div class="max-w-7xl mx-auto px-4 md:px-10">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
+<!-- Brand -->
+<div class="flex flex-col gap-4">
+<div class="flex items-center gap-2 text-[#111318] dark:text-white">
+<span class="material-symbols-outlined text-primary text-2xl">school</span>
+<h2 class="text-lg font-bold">Edusoft</h2>
+</div>
+<p class="text-gray-500 text-sm leading-relaxed">
+                         La plateforme de référence pour la digitalisation de l'éducation au Sénégal. Simple, complète et sécurisée.
+                     </p>
+</div>
+<!-- Product Links -->
+<div class="flex flex-col gap-4">
+<h3 class="font-bold text-[#111318] dark:text-white">Produit</h3>
+<div class="flex flex-col gap-2">
+<a class="text-gray-500 hover:text-primary text-sm" href="pages/fonctionnalites.html">Fonctionnalités</a>
+<a class="text-gray-500 hover:text-primary text-sm" href="pages/fonctionnalites.html">Pour les Écoles</a>
+<a class="text-gray-500 hover:text-primary text-sm" href="pages/fonctionnalites.html">Pour les Universités</a>
+<a class="text-gray-500 hover:text-primary text-sm" href="pages/packs-offres.html">Tarifs</a>
+</div>
+</div>
+<!-- Company Links -->
+<div class="flex flex-col gap-4">
+<h3 class="font-bold text-[#111318] dark:text-white">Entreprise</h3>
+<div class="flex flex-col gap-2">
+<a class="text-gray-500 hover:text-primary text-sm" href="#apropos">À propos</a>
+<a class="text-gray-500 hover:text-primary text-sm" href="pages/problemes-solutions.html">Blog</a>
+<a class="text-gray-500 hover:text-primary text-sm" href="pages/demo-contact.html">Carrières</a>
+<a class="text-gray-500 hover:text-primary text-sm" href="pages/demo-contact.html">Partenaires</a>
+</div>
+</div>
+<!-- Contact -->
+<div class="flex flex-col gap-4">
+<h3 class="font-bold text-[#111318] dark:text-white">Contact</h3>
+<div class="flex flex-col gap-3">
+<div class="flex items-center gap-2 text-gray-500 text-sm">
+<span class="material-symbols-outlined text-base">location_on</span> Dakar, Sénégal
+                         </div>
+<div class="flex items-center gap-2 text-gray-500 text-sm">
+<span class="material-symbols-outlined text-base">phone</span> +221 33 000 00 00
+                         </div>
+<div class="flex items-center gap-2 text-gray-500 text-sm">
+<span class="material-symbols-outlined text-base">mail</span> contact@edusoft.sn
+                         </div>
+</div>
+</div>
+</div>
+<div class="border-t border-gray-200 dark:border-gray-800 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
+<p class="text-gray-400 text-sm">&copy; 2023 Edusoft Inc. Tous droits réservés.</p>
+<div class="flex gap-6">
+<a class="text-gray-400 hover:text-gray-600 dark:hover:text-gray-200 text-sm" href="pages/demo-contact.html">Confidentialité</a>
+<a class="text-gray-400 hover:text-gray-600 dark:hover:text-gray-200 text-sm" href="pages/demo-contact.html">Mentions légales</a>
+</div>
+</div>
+</div>
+</footer>
+<script defer src="assets/js/cta-links.js"></script>
+</body></html>
